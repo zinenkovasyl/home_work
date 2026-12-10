@@ -86,4 +86,4 @@ if __name__ == '__main__':
     linked_list.append(40)
     linked_list.pop()
 
-    print(f"Linked list: {linked_list}")
+    print(f"Linked list: {linked_list} (довжина: {len(linked_list)})")

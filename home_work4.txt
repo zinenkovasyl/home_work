@@ -1,3 +1,26 @@
-Linked list: 5 -> 20
+Приклад 1
+
+Linked list: 5 -> 20 (довжина: 2)
 
 Process finished with exit code 0
+
+
+Приклад 2:
+
+99
+Linked list:  (довжина: 0)
+
+Process finished with exit code 0
+
+
+Приклад 3:
+
+Traceback (most recent call last):
+  File "D:\kyber\home_work\home_work4.py", line 82, in <module>
+    linked_list.pop()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\kyber\home_work\home_work4.py", line 46, in pop
+    raise IndexError("Cannot pop from an empty list")
+IndexError: Cannot pop from an empty list
+
+Process finished with exit code 1
