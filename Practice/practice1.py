@@ -8,8 +8,7 @@ def analyze_number():
     digits_sum = hundreds + tens + units
     is_valid = (digits_sum % 2 == 0) and (digits_sum > 10)
 
-    print(f"n = {n} => сума = {digits_sum}, is_valid = {is_valid}")
-
+    print(f"Завдання 1: n = {n} => сума = {digits_sum}, is_valid = {is_valid}")
 
 # Завдання 2
 def count_passed(scores):
@@ -37,8 +36,7 @@ class Student:
 
 def run_student_demo():
     student = Student("Олена", 85)
-    print(f"{student} | {student.is_passed()}")
-
+    print(f"Завдання 3: {student} | {student.is_passed()}")
 
 # Виконання
 if __name__ == '__main__':
@@ -46,6 +44,6 @@ if __name__ == '__main__':
 
     assert count_passed([95, 55, 105, 74, -5, 60]) == 3
     assert count_passed([0, 59, 101, -10]) == 0
-    print(count_passed([95, 55, 105, 74, -5, 60]))
-
+    test_scores = [95, 55, 105, 74, -5, 60]
+    print(f"Завдання 2: count_passed({test_scores}) => {count_passed(test_scores)}")
     run_student_demo()
